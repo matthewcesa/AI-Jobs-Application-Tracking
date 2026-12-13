@@ -1,5 +1,3 @@
-# AI-Jobs-Application-Tracking
-Paste a job offer, get the key information, see which skills you are missing, and track your application.
 # AI Job Application Tracker
  
 Paste a job offer, get the key information, see which skills you are missing, and track your application.
@@ -7,10 +5,6 @@ Paste a job offer, get the key information, see which skills you are missing, an
 > **Status:** work in progress
  
 ## Demo
- 
-- Live demo: _link to add_
-- Video (2 min): _link to add_
-- Screenshot: _to add_
  
 ## Problem
  
@@ -46,7 +40,6 @@ _To be filled with measured values only._
  
 ## Technical choices
  
-_Which method you kept, why, and what you rejected._
  
 ## Getting started
  
