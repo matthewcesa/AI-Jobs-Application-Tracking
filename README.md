@@ -10,6 +10,11 @@ Paste a job offer, get the key information, see which skills you are missing, an
  
 With dozens of applications, it is easy to lose track and hard to know which skills to work on.
  
+
+ ## Launching
+
+ Start by typing the command "source activate.sh" to initiatie the envrionment.
+ 
 **Target user:** a student looking for a software engineering internship.
  
 ## Features (planned for v1)
