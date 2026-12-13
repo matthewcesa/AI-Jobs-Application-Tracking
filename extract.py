@@ -15,7 +15,8 @@ Rules:
 - Exclude soft skills, spoken languages and degrees.
 - "Java or Python": list both.
 - Technologies mentioned but not asked for: do not list them.
-- required_skills: asked for. preferred_skills: a plus or nice to have."""
+- required_skills: asked for. preferred_skills: a plus or nice to have.
+- If a value is not stated, output JSON null. Never write "not specified" or "non spécifié"."""
 
 
 def extract(text: str) -> JobOffer:
